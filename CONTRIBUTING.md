@@ -1,5 +1,5 @@
 # Contributing
-[Русская версия](./CONTRIBUTING_ru.md)
+[Русская версия](https://github.com/modoruru/.github/blob/main/CONTRIBUTING_ru.md)
 ## Basic guidelines
 
 ### Do not make PR for formatting or "cleaning" code
