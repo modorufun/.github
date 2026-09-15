@@ -1,5 +1,5 @@
 # Контрибьютинг
-[English version](https://github.com/modoruru/.github/blob/main/CONTRIBUTING_ru.md)
+[English version](https://github.com/modoruru/.github/blob/main/CONTRIBUTING.md)
 ## Основное руководоство
 
 ### Не создавайте PR для форматирования или "очистки" кода
